@@ -176,7 +176,7 @@ These URLs were supplied for this submission. Q1's viewer fetch reached a sign-i
 
 ## Repository Publishing Status
 
-Published as a public GitHub repository on branch `main`. Initial commit: [`68e450e`](https://github.com/AnjiRangala/Frugal-Testing-Assignment/commit/68e450e2995bd091fb147f9701c08961f5aa3ba6). The repository was fetched anonymously after push to verify public access. See [the publishing guide](documentation/PUBLISHING.md) for publication details.
+Published as a public GitHub repository on branch `main`. Initial commit: [`68e450e`](https://github.com/AnjiRangala/Frugal-Testing-Assignment/commit/68e450e2995bd091fb147f9701c08961f5aa3ba6); publication-status follow-up: [`569faa6`](https://github.com/AnjiRangala/Frugal-Testing-Assignment/commit/569faa6d7d5ff7550a5a1b3e6436ba4930acf7d6). The repository was fetched anonymously after push to verify public access. See [the publishing guide](documentation/PUBLISHING.md) for publication details.
 
 ## GitHub Submission Links
 

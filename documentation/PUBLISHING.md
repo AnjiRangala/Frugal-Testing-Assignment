@@ -5,6 +5,7 @@
 - Public repository: [AnjiRangala/Frugal-Testing-Assignment](https://github.com/AnjiRangala/Frugal-Testing-Assignment).
 - Branch: `main`; remote: `origin` at `https://github.com/AnjiRangala/Frugal-Testing-Assignment.git`.
 - Initial commit: `68e450e` — “Complete Frugal Testing AI-Native Software Engineer Internship Assignment”.
+- Documentation follow-up: `569faa6` — “Record verified GitHub publication and video link status”.
 - The repository was fetched anonymously after push and showed the expected files and public status.
 - Git author name/email were configured locally for this repository only. Global Git configuration was not modified.
 - GitHub CLI authentication was already available for `AnjiRangala`; no token was exposed in project files or logs.

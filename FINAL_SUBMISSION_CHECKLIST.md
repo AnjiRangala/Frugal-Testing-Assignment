@@ -41,9 +41,22 @@
 - Original workspace Git repository: **None found** at `C:\ft` or in the three original source folders.
 - Submission repository: **Public and published**; anonymous fetch shows the repository and contents.
 - Branch: `main`; remote: `origin` at the requested GitHub URL.
-- Initial commit: `68e450e` with message “Complete Frugal Testing AI-Native Software Engineer Internship Assignment”.
+- Initial commit: `68e450e2995bd091fb147f9701c08961f5aa3ba6` with message “Complete Frugal Testing AI-Native Software Engineer Internship Assignment”.
+- Follow-up documentation commit: `569faa6d7d5ff7550a5a1b3e6436ba4930acf7d6` with message “Record verified GitHub publication and video link status”.
 - Commit author was set locally to the candidate-confirmed name/email; global Git settings were not changed.
 - Push completed without force-push. No unrelated repository or remote was overwritten.
+
+## Published URLs
+
+- Main repository: https://github.com/AnjiRangala/Frugal-Testing-Assignment
+- Q1 source: https://github.com/AnjiRangala/Frugal-Testing-Assignment/tree/main/Q1-UI-Automation
+- Q2 source: https://github.com/AnjiRangala/Frugal-Testing-Assignment/tree/main/Q2-API-Automation
+- Q3 source: https://github.com/AnjiRangala/Frugal-Testing-Assignment/tree/main/Q3-Shadow-DOM
+- Reports: https://github.com/AnjiRangala/Frugal-Testing-Assignment/tree/main/reports
+- Test results: https://github.com/AnjiRangala/Frugal-Testing-Assignment/blob/main/reports/test-results.md
+- Documentation: https://github.com/AnjiRangala/Frugal-Testing-Assignment/tree/main/documentation
+- Root README: https://github.com/AnjiRangala/Frugal-Testing-Assignment/blob/main/README.md
+- Final checklist: https://github.com/AnjiRangala/Frugal-Testing-Assignment/blob/main/FINAL_SUBMISSION_CHECKLIST.md
 
 ## Remaining Actions
 
