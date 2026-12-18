@@ -65,4 +65,4 @@ Latest run against the copied repository tree on 2026-12-18: **9 passed, 0 faile
 
 [Q2 API Automation workflow video](https://drive.google.com/file/d/1q0ksRZPgQZ1o5GIWR12q7PJPaAJb39_t/view?usp=drive_link) (candidate-provided URL; access permissions not independently verified).
 
-See [RUN_COMMANDS.md](RUN_COMMANDS.md), [SOURCE_CODE_WALKTHROUGH.md](SOURCE_CODE_WALKTHROUGH.md), and [VIDEO_PRESENTATION_SCRIPT.md](VIDEO_PRESENTATION_SCRIPT.md) for the screen-recording sequence. No video has been recorded or uploaded.
+See [RUN_COMMANDS.md](RUN_COMMANDS.md), [SOURCE_CODE_WALKTHROUGH.md](SOURCE_CODE_WALKTHROUGH.md), and [VIDEO_PRESENTATION_SCRIPT.md](VIDEO_PRESENTATION_SCRIPT.md) for the screen-recording sequence. A candidate-provided Drive URL is listed above; viewer metadata identified an MP4, but playback permission was not verified.

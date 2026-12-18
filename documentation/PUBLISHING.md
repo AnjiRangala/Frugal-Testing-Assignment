@@ -2,21 +2,20 @@
 
 ## Current State
 
-- Local Git repository initialized in `C:\ft\Frugal-Testing-Assignment`.
-- No remote, commits, staging, or push has been created.
-- An unauthenticated fetch of the requested GitHub URL returned 404. This does not distinguish an absent repository from a private repository the current session cannot view.
-- The configured global Git author identity does not match the candidate. Do not commit using the current global identity.
+- Public repository: [AnjiRangala/Frugal-Testing-Assignment](https://github.com/AnjiRangala/Frugal-Testing-Assignment).
+- Branch: `main`; remote: `origin` at `https://github.com/AnjiRangala/Frugal-Testing-Assignment.git`.
+- Initial commit: `68e450e` — “Complete Frugal Testing AI-Native Software Engineer Internship Assignment”.
+- The repository was fetched anonymously after push and showed the expected files and public status.
+- Git author name/email were configured locally for this repository only. Global Git configuration was not modified.
+- GitHub CLI authentication was already available for `AnjiRangala`; no token was exposed in project files or logs.
 
-## Confirm Before Publishing
+## Verified Publication Actions
 
-1. Is `AnjiRangala/Frugal-Testing-Assignment` an existing private repository, or should one be created?
-2. Should the repository be public or private? Do not change visibility without explicit confirmation.
-3. What commit email should be used for Rangala Anji? The global Git identity currently belongs to a different person.
-4. Is there explicit approval to push the prepared submission?
+The target did not exist or was not visible before publication; authenticated `gh repo view` could not resolve it. With the candidate's explicit approval, the public repository was created, the `origin` remote was added, and `main` was pushed. No existing remote was overwritten and no force-push was used.
 
-## Authenticate
+## Authentication Used
 
-After the destination and visibility are confirmed, authenticate with GitHub CLI in a terminal:
+GitHub CLI reported an authenticated `AnjiRangala` account with repository scope. For future sessions, check authentication with:
 
 ```powershell
 gh auth login
@@ -25,38 +24,24 @@ gh auth status
 
 Complete any browser/device verification directly in the terminal/browser. Do not paste passwords, access tokens, or recovery codes into chat.
 
-## Verify Destination Before Adding a Remote
+Do not paste passwords, access tokens, or recovery codes into chat or project files. Use `gh auth login` directly in the terminal if reauthentication is needed.
+
+## Verify the Published Repository
 
 ```powershell
 gh repo view AnjiRangala/Frugal-Testing-Assignment
+git -C C:\ft\Frugal-Testing-Assignment remote -v
+git -C C:\ft\Frugal-Testing-Assignment status --short --branch
 ```
 
-If the repository exists and is the intended destination, add the remote only after confirmation:
+## Future Updates
 
 ```powershell
-git remote add origin https://github.com/AnjiRangala/Frugal-Testing-Assignment.git
-git remote -v
-```
-
-If it does not exist, create it only after confirming the requested visibility. Do not use overwrite, force-push, or destructive cleanup commands.
-
-## Commit and Push (After Approval)
-
-Set the repository-local author identity using the email supplied by the candidate, then stage and review the exact file list. Do not copy the current global identity. For example, after the candidate confirms the email:
-
-```powershell
-git config user.name "Rangala Anji"
-git config user.email "<confirmed candidate email>"
 git add .
+git diff --cached --check
 git diff --cached --stat
-git status --short
-git commit -m "Prepare Frugal Testing assignment for submission"
+git commit -m "Describe the focused assignment update"
+git push origin main
 ```
 
-Push only after the candidate explicitly approves:
-
-```powershell
-git push -u origin main
-```
-
-If the local branch is not `main`, inspect `git branch --show-current` and agree on the target branch before pushing.
+Review staged files before each future commit. Never force-push or change repository visibility without authorization.

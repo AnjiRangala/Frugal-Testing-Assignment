@@ -18,6 +18,7 @@
 
 ## Submission Status
 
-- [ ] Video recorded: **No**
-- [ ] Google Drive upload: **No**
-- [ ] Google Drive sharing permission configured: **No**
+- [x] Candidate supplied a workflow video URL; Drive returned MP4 metadata.
+- [ ] Video playback reviewed: **Not verified**.
+- [ ] Google Drive public sharing permission: **Not verified**.
+- [x] GitHub source published: public repository on `main`.

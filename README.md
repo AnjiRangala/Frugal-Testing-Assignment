@@ -165,7 +165,6 @@ GitHub Copilot was used to generate and iteratively validate the three local pro
 - All apps are local demonstrations, not production services. Q1/Q2 use in-memory storage; Q2’s demo credential values are synthetic fixtures and must never be reused as real credentials.
 - Q1’s corruption test proves the client retained its prior valid display. The valid quantity update is processed by the mock before Playwright corrupts the returned response, so this is not backend rollback proof.
 - Q3’s role/name helper approximates a limited set of DOM/ARIA semantics; it is not a full browser accessibility-tree computation. Cross-origin iframe access is restricted by browser same-origin policy and was not exercised in the latest run.
-- The Git global author identity does not match the candidate. No commit was created under that identity, no remote is configured, and no push was attempted. Confirm the desired commit identity before committing/pushing.
 
 ## Workflow Demonstrations
 
@@ -173,8 +172,19 @@ GitHub Copilot was used to generate and iteratively validate the three local pro
 - Q2 API Automation: [Google Drive video](https://drive.google.com/file/d/1q0ksRZPgQZ1o5GIWR12q7PJPaAJb39_t/view?usp=drive_link)
 - Q3 Shadow DOM: [Google Drive video](https://drive.google.com/file/d/13Q_PrNdlQGtlOwgVy_Uxt6q0Y_jnGMAu/view?usp=drive_link)
 
-These URLs were supplied for this submission. A fetch of Q1 reached a Google Drive sign-in page; Q2/Q3 returned Drive viewer metadata, but playback and public sharing permissions were not verified.
+These URLs were supplied for this submission. Q1's viewer fetch reached a sign-in page; Q2/Q3 returned Drive viewer metadata. Playback and public sharing permissions were not verified.
 
 ## Repository Publishing Status
 
-The cleaned submission tree is prepared locally as `Frugal-Testing-Assignment` and initialized as a local Git repository. The original `C:\ft` workspace had no Git repository or remote. The new submission repository has no remote, commit, or push. An anonymous fetch of [the requested GitHub target](https://github.com/AnjiRangala/Frugal-Testing-Assignment) returned HTTP 404; this may mean it is private or not yet created. The configured global Git author identity does not match the candidate, so a commit is paused until the correct author identity is confirmed. No push was attempted. See [the publishing guide](documentation/PUBLISHING.md).
+Published as a public GitHub repository on branch `main`. Initial commit: [`68e450e`](https://github.com/AnjiRangala/Frugal-Testing-Assignment/commit/68e450e2995bd091fb147f9701c08961f5aa3ba6). The repository was fetched anonymously after push to verify public access. See [the publishing guide](documentation/PUBLISHING.md) for publication details.
+
+## GitHub Submission Links
+
+- Main repository: [Frugal-Testing-Assignment](https://github.com/AnjiRangala/Frugal-Testing-Assignment)
+- Q1 source: [Q1-UI-Automation](https://github.com/AnjiRangala/Frugal-Testing-Assignment/tree/main/Q1-UI-Automation)
+- Q2 source: [Q2-API-Automation](https://github.com/AnjiRangala/Frugal-Testing-Assignment/tree/main/Q2-API-Automation)
+- Q3 source: [Q3-Shadow-DOM](https://github.com/AnjiRangala/Frugal-Testing-Assignment/tree/main/Q3-Shadow-DOM)
+- Test reports: [reports](https://github.com/AnjiRangala/Frugal-Testing-Assignment/tree/main/reports)
+- Documentation: [documentation](https://github.com/AnjiRangala/Frugal-Testing-Assignment/tree/main/documentation)
+- Root README: [README.md](https://github.com/AnjiRangala/Frugal-Testing-Assignment/blob/main/README.md)
+- Final checklist: [FINAL_SUBMISSION_CHECKLIST.md](https://github.com/AnjiRangala/Frugal-Testing-Assignment/blob/main/FINAL_SUBMISSION_CHECKLIST.md)

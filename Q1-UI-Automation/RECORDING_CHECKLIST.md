@@ -20,6 +20,7 @@
 
 ## Submission Status
 
-- [ ] Video recorded: **No**
-- [ ] Google Drive upload: **No**
-- [ ] Google Drive sharing permission configured: **No**
+- [x] Candidate supplied a workflow video URL.
+- [ ] Video content reviewed: **Not verified**; anonymous viewer requested sign-in.
+- [ ] Google Drive public sharing permission: **Not verified**.
+- [x] GitHub source published: public repository on `main`.

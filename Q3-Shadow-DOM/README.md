@@ -67,4 +67,4 @@ Latest run against the copied repository tree on 2026-12-18: **3 passed, 0 faile
 
 [Q3 Shadow DOM workflow video](https://drive.google.com/file/d/13Q_PrNdlQGtlOwgVy_Uxt6q0Y_jnGMAu/view?usp=drive_link) (candidate-provided URL; access permissions not independently verified).
 
-See [RUN_COMMANDS.md](RUN_COMMANDS.md), [SOURCE_CODE_WALKTHROUGH.md](SOURCE_CODE_WALKTHROUGH.md), and [VIDEO_PRESENTATION_SCRIPT.md](VIDEO_PRESENTATION_SCRIPT.md) for the recording packet. No video has been recorded or uploaded.
+See [RUN_COMMANDS.md](RUN_COMMANDS.md), [SOURCE_CODE_WALKTHROUGH.md](SOURCE_CODE_WALKTHROUGH.md), and [VIDEO_PRESENTATION_SCRIPT.md](VIDEO_PRESENTATION_SCRIPT.md) for the recording packet. A candidate-provided Drive URL is listed above; viewer metadata identified an MP4, but playback permission was not verified.

@@ -63,4 +63,4 @@ Latest run against the copied repository tree on 2026-12-18: **2 passed, 0 faile
 
 [Q1 UI Automation workflow video](https://drive.google.com/file/d/1L7tbY8qXvHUprRFR8QFPVGDDGMF4RLbK/view?usp=drive_link) (candidate-provided URL; access permissions not independently verified).
 
-Stable evidence is in `reports/execution.log` and `reports/test_summary.json`; timestamped screenshots and trace are retained alongside earlier development runs. See [RUN_COMMANDS.md](RUN_COMMANDS.md), [SOURCE_CODE_WALKTHROUGH.md](SOURCE_CODE_WALKTHROUGH.md), and [VIDEO_PRESENTATION_SCRIPT.md](VIDEO_PRESENTATION_SCRIPT.md) for the recording packet. No video has been recorded or uploaded.
+Stable evidence is in `reports/execution.log` and `reports/test_summary.json`; timestamped screenshots and trace are retained alongside earlier development runs. See [RUN_COMMANDS.md](RUN_COMMANDS.md), [SOURCE_CODE_WALKTHROUGH.md](SOURCE_CODE_WALKTHROUGH.md), and [VIDEO_PRESENTATION_SCRIPT.md](VIDEO_PRESENTATION_SCRIPT.md) for the recording packet. A candidate-provided video URL is listed above; its viewer requires sign-in in the anonymous fetch, so playback access is unverified.

@@ -17,9 +17,9 @@
 
 | Project | Workflow video recorded | Google Drive upload | Sharing permission |
 | --- | --- | --- | --- |
-| Q1 UI Automation | Candidate supplied a URL; video content not reviewed | Not uploaded by this agent; candidate-provided URL is unverified as an upload record | Not verified; anonymous fetch reached a sign-in page |
-| Q2 API Automation | Candidate supplied a URL; Drive metadata identified an MP4 title | Not uploaded by this agent; candidate-provided URL is unverified as an upload record | Not verified; metadata fetch does not prove playback access |
-| Q3 Shadow DOM | Candidate supplied a URL; Drive metadata identified an MP4 title | Not uploaded by this agent; candidate-provided URL is unverified as an upload record | Not verified; metadata fetch does not prove playback access |
+| Q1 UI Automation | Candidate-provided link present; video content not reviewed | Upload action was not performed by this agent; Drive URL requires sign-in | Public playback not verified |
+| Q2 API Automation | Candidate-provided link present; Drive returned MP4 metadata | Upload action was not performed by this agent; file ownership/upload date not verified | Playback permission not verified |
+| Q3 Shadow DOM | Candidate-provided link present; Drive returned MP4 metadata | Upload action was not performed by this agent; file ownership/upload date not verified | Playback permission not verified |
 
 ## Repository Checks
 
@@ -38,17 +38,16 @@
 ## GitHub Publishing
 
 - Repository target requested: `https://github.com/AnjiRangala/Frugal-Testing-Assignment`.
-- Existing workspace Git repository: **None found** at `C:\ft` or in the three original source folders.
-- New submission directory: local Git initialized; **no remote configured, no commit created**.
-- Anonymous fetch of the target repository URL returned HTTP 404. The repository may be private or may not have been created; this check cannot distinguish those cases.
-- Global Git author identity did not match the candidate, so no commit was made under that identity. No remote was added and no push was attempted.
-- Publication/public visibility: **Not done; explicit confirmation required**.
+- Original workspace Git repository: **None found** at `C:\ft` or in the three original source folders.
+- Submission repository: **Public and published**; anonymous fetch shows the repository and contents.
+- Branch: `main`; remote: `origin` at the requested GitHub URL.
+- Initial commit: `68e450e` with message “Complete Frugal Testing AI-Native Software Engineer Internship Assignment”.
+- Commit author was set locally to the candidate-confirmed name/email; global Git settings were not changed.
+- Push completed without force-push. No unrelated repository or remote was overwritten.
 
 ## Remaining Actions
 
-- [ ] Confirm whether the GitHub target is an existing private repo or should be created.
-- [ ] Confirm the desired commit author email/identity before creating the first commit.
-- [ ] Confirm before pushing or changing repository visibility.
-- [ ] Verify Google Drive playback/sharing permissions, especially Q1 which prompted sign-in during fetch.
+- [ ] Candidate may verify video playback/sharing from a signed-out browser; Q1 prompted sign-in, Q2/Q3 returned metadata but playback was not checked.
+- [ ] Re-run tests before any future code change or release.
 
-No videos were changed or uploaded by this preparation task. The supplied URLs are included in the root README and each project README. Repository structure and test preparation are complete; GitHub publication and Drive access verification remain pending.
+Video URLs supplied by the candidate are included in the root README and each project README. No video file was altered or uploaded by this GitHub publication task. The repository is published; only independent Drive playback verification remains outstanding.
