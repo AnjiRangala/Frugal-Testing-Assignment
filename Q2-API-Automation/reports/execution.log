@@ -1,0 +1,18 @@
+2026-12-18 09:50:08,425 INFO TEST tests/test_api_automation.py::test_api_root_lists_local_endpoints: PASSED
+2026-12-18 09:50:08,484 INFO POST /booking status=201 dynamically_extracted_booking_id=3c01f190756349faa4030dfa9ae325d7
+2026-12-18 09:50:08,502 INFO TEST tests/test_api_automation.py::test_valid_booking_creation: PASSED
+2026-12-18 09:50:08,515 INFO POST /booking status=201 dynamically_extracted_booking_id=30da431fa7734acda816802a4cf219b9
+2026-12-18 09:50:08,515 INFO Prepared update timestamp=2026-12-18T09:50:08.515592+05:30 raw_body={"additionalneeds":"Updated synthetic test data","bookingdates":{"checkin":"2027-01-10","checkout":"2027-01-15"},"depositpaid":true,"firstname":"Anji","lastname":"Rangala","totalprice":175} X-Idempotency-Key=dcebeac62be4879784cd2b6ddf9660fa78894b1c1e9848bbabc0a3e169149b6c
+2026-12-18 09:50:08,519 INFO Authorized PUT /booking/30da431fa7734acda816802a4cf219b9 status=200
+2026-12-18 09:50:08,523 INFO Unauthenticated exact replay elapsed_seconds=0.003143 status=401
+2026-12-18 09:50:08,548 INFO TEST tests/test_api_automation.py::test_dynamic_chaining_authorized_update_and_unauthorized_replay: PASSED
+2026-12-18 09:50:08,554 INFO POST /booking status=201 dynamically_extracted_booking_id=2a9e99048e244642a3a96ce1ad38988e
+2026-12-18 09:50:08,594 INFO TEST tests/test_api_automation.py::test_authorized_duplicate_does_not_repeat_mutation: PASSED
+2026-12-18 09:50:08,609 INFO POST /booking status=201 dynamically_extracted_booking_id=0be3a7945e0a4f16a4774523c18af7b2
+2026-12-18 09:50:08,644 INFO TEST tests/test_api_automation.py::test_same_idempotency_key_with_different_body_conflicts: PASSED
+2026-12-18 09:50:08,671 INFO TEST tests/test_api_automation.py::test_missing_authentication_is_rejected: PASSED
+2026-12-18 09:50:08,686 INFO TEST tests/test_api_automation.py::test_invalid_booking_id_is_not_found: PASSED
+2026-12-18 09:50:08,700 INFO POST /booking status=201 dynamically_extracted_booking_id=847ef893bfbe4811af490233df491439
+2026-12-18 09:50:08,717 INFO TEST tests/test_api_automation.py::test_missing_idempotency_key_is_rejected: PASSED
+2026-12-18 09:50:08,733 INFO TEST tests/test_api_automation.py::test_invalid_authentication_does_not_disclose_booking: PASSED
+2026-12-18 09:50:08,739 INFO SESSION result=passed collected=9 passed=9 failed=0 skipped=0 errors=0

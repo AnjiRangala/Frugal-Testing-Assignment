@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ledger Authorization</title>
+  <style>
+    :root { color-scheme:light; --ink:#1d2c2a; --muted:#647672; --pine:#17594b; --line:#dce5e0; --mint:#e9f4ef; --copper:#bb644c; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:19px; color:var(--ink); background:#f9fbfa; font-family:"Trebuchet MS","Segoe UI",sans-serif; }
+    .ledger { max-width:520px; margin:0 auto; }
+    .kicker { margin:0 0 11px; color:var(--muted); font:9px Consolas,monospace; }
+    h1 { margin:0 0 8px; font:500 25px Georgia,serif; }
+    .copy { max-width:390px; margin:0 0 19px; color:var(--muted); font-size:11px; line-height:1.55; }
+    .authorize { display:flex; width:100%; min-height:47px; align-items:center; justify-content:space-between; padding:0 15px; border:0; color:#fff; background:var(--pine); cursor:pointer; font:600 12px "Trebuchet MS",sans-serif; }
+    .authorize:hover { background:#104638; }
+    .authorize:focus-visible { outline:3px solid var(--copper); outline-offset:3px; }
+    .arrow { color:#d3eee3; font-size:17px; }
+    .live-region { min-height:33px; margin:11px 0 0; padding:8px 10px; color:var(--pine); background:var(--mint); font:9px Consolas,monospace; }
+    .ledger-id { margin-top:14px; color:#83928c; font:8px Consolas,monospace; }
+  </style>
+</head>
+<body>
+  <main class="ledger">
+    <p class="kicker">LEDGER ENTRY / PENDING REVIEW</p>
+    <h1>Authorization request</h1>
+    <p class="copy">Confirm the synthetic ledger entry below. This local control does not contact a payment provider.</p>
+    <button class="authorize" type="button" aria-label="Authorize Ledger" data-qa="">
+      <span>Authorize Ledger</span><span class="arrow" aria-hidden="true">↗</span>
+    </button>
+    <p class="live-region" role="status" aria-live="polite">Ledger is ready for authorization.</p>
+    <p class="ledger-id">REFERENCE / <span id="ledger-reference"></span></p>
+  </main>
+  <script>
+    (() => {
+      const uuid = () => crypto.randomUUID();
+      const button = document.querySelector(".authorize");
+      const status = document.querySelector("[aria-live='polite']");
+      button.id = `authorize-ledger-${uuid()}`;
+      button.dataset.qa = uuid();
+      document.querySelector("#ledger-reference").textContent = uuid().slice(0, 8).toUpperCase();
+      document.body.dataset.qa = uuid();
+      button.addEventListener("click", () => {
+        status.textContent = "Synthetic ledger authorization selected.";
+      });
+    })();
+  </script>
+</body>
+</html>

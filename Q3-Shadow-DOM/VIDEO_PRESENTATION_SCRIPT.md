@@ -1,0 +1,18 @@
+# Q3 Video Presentation Script
+
+Target duration: about 6.5 minutes, with extra time for the detailed source walkthrough.
+
+| Part / duration | What to say | What to show / file to open | Terminal command | Actual result to explain |
+| --- | --- | --- | --- | --- |
+| 1. Candidate introduction / 20 sec | “My name is Rangala Anji, roll number 23BQ1A05J4, CSE at Vasireddy Venkatadri Institute of Technology.” | `README.md` project heading/candidate details. | None. | Introduce the local Shadow DOM accessibility demo. |
+| 2. Project objective / 25 sec | “The goal is to find an accessible button through nested Web Components and a same-origin frame without depending on changing IDs.” | `README.md`, `REQUIREMENT_TRACEABILITY.md`. | None. | State the boundary limitation and test-only seam clearly. |
+| 3. Live application demonstration / 45 sec | “The page contains the closed app root, open payment gateway, then same-origin ledger iframe. In normal mode, the closed root is not exposed.” | Browser at `http://127.0.0.1:8765/`; then `?testMode=1`. | Server terminal already running: `python -m http.server 8765 --bind 127.0.0.1 --directory .` | Show normal mode, test mode, switch, status, and named button. |
+| 4. Terminal test execution / 40 sec | “I’ll run the full Playwright suite against the local page.” | Terminal output. | `python -m pytest -v tests\test_shadow_dom.py` | Submission-copy result: 3 passed in 4.32 seconds. |
+| 5. Actual results / 40 sec | “The log shows a unique role/name match on each of three loads, changed IDs and UUIDs, and two matches in the deliberate ambiguity test.” | `reports/execution.log`, `reports/test_summary.json`, screenshot. | `Get-Content .\reports\execution.log` | `shadowRoot` remained null, one frame was visited, and the duplicate was rejected rather than guessed. |
+| 6. Complete source walkthrough / 1 min 55 sec | “I’ll explain the host components first, then the locator, prompt, tests, and evidence.” | Open `index.html`, `components.js`, `iframe.html`, `shadow_locator.js`, `accessibility_prompt.md`, `tests/conftest.py`, `tests/test_shadow_dom.py`, `styles.css`, `requirements.txt`. | Optional: `Get-ChildItem -Force` | Explain WeakMap, test-mode gating, accessible semantics, traversal, diagnostics, ARIA assertions, and traces. |
+| 7. GitHub Copilot prompts / 35 sec | “The history index contains the original Q3 generation brief in one Copilot Chat session; it does not show separate analysis or final-review prompts.” | `GENAI_PROMPT_HISTORY.md`; open session `b6a29c74-509e-4faa-ab9b-650c654ca471`, turn 2. | None. | Do not present inferred prompts as verbatim history. |
+| 8. Debugging and improvements / 35 sec | “The Q3 test run had no failing cases. The main improvement after review is to state the role/name helper's limits accurately; it is not a complete accessibility-tree implementation.” | `GENAI_PROMPT_HISTORY.md`, `SOURCE_CODE_WALKTHROUGH.md`. | None. | Cross-origin diagnostics exist in code but were not exercised by the latest test. |
+| 9. Technical justification / 30 sec | “Semantic names survive generated ID changes; the test seam is only for the owned local component. A closed root is not directly accessible through standard JavaScript.” | `TECHNICAL_JUSTIFICATION.md`, `accessibility_prompt.md`. | None. | Explain same-origin access and ambiguity handling. |
+| 10. Conclusion / 15 sec | “The local tests pass and the evidence is saved. I have not recorded or uploaded the video.” | `RECORDING_CHECKLIST.md`. | Stop server with Ctrl+C after recording. | Recording and Drive statuses remain not done. |
+
+Estimated total: about 6.5 minutes. Allow more time if explaining the traversal code line by line.

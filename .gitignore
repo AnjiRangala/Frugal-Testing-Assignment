@@ -1,0 +1,40 @@
+# Python virtual environments and generated caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.token
+*.secret
+*api_key*
+*api-key*
+secrets.json
+secrets/
+credentials.json
+credentials.*.json
+*.credentials
+*password*.txt
+
+# Build and editor artifacts
+build/
+dist/
+node_modules/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+.coverage
+htmlcov/
+
+# Keep test reports, screenshots, and Playwright traces tracked.

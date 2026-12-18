@@ -1,0 +1,18 @@
+2026-12-18 09:16:38,748 INFO TEST tests/test_ui_automation.py::test_catalog_endpoint_has_synthetic_products: PASSED
+2026-12-18 09:16:43,379 INFO Product API interception selected_delay_ms=5079 url=http://127.0.0.1:5001/api/products
+2026-12-18 09:16:48,516 INFO Product API fulfilled status=200 actual_elapsed_ms=5136.80
+2026-12-18 09:16:48,609 INFO Skeleton disappeared at 2026-12-18T03:46:48.554903+00:00; race double-click offsets_ms=[2.4, 2.5] replacements=1
+2026-12-18 09:16:48,696 WARNING Race interaction failure attempt=1 error=ElementHandle.click: Element is not attached to the DOM
+Call log:
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+
+2026-12-18 09:16:48,823 INFO Circuit-breaker attempt=2 recovered by clicking reacquired selector
+2026-12-18 09:16:49,605 INFO Pre-corruption screenshot saved: 20261218T034637Z_cart-before-corruption.png
+2026-12-18 09:16:49,685 INFO Cart response intercepted at=2026-12-18T03:46:49.670050+00:00 request=http://127.0.0.1:5001/api/cart/quantity status=200 original_json={"items": [{"name": "Trail Runner", "product_id": "trail-runner", "quantity": 2, "size": "S", "unit_price": 84.5}], "total": 169.0} modified_json={"items": [{"name": "Trail Runner", "product_id": "trail-runner", "quantity": 1.5, "size": "S", "unit_price": "not-a-price"}], "total": 169.0}
+2026-12-18 09:16:49,690 INFO Corrupted cart response fulfilled at=2026-12-18T03:46:49.690003+00:00
+2026-12-18 09:16:49,880 INFO Post-corruption screenshot saved: 20261218T034637Z_cart-after-corruption.png
+2026-12-18 09:16:50,019 INFO Cart corruption classification=SECURE_ERROR_BOUNDARY_FALLBACK
+2026-12-18 09:16:50,031 INFO TEST tests/test_ui_automation.py::test_delayed_loading_race_recovery_and_corrupt_cart_response: PASSED
+2026-12-18 09:16:50,322 INFO Playwright trace saved: trace_20261218T034637Z_ui-run.zip
+2026-12-18 09:16:50,545 INFO SESSION result=passed collected=2 passed=2 failed=0 skipped=0 errors=0

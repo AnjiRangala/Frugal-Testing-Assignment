@@ -1,0 +1,4 @@
+2026-12-17 20:37:44,552 INFO TEST tests/test_ui_automation.py::test_catalog_endpoint_has_synthetic_products: PASSED
+2026-12-17 20:37:49,458 INFO TEST tests/test_ui_automation.py::test_delayed_loading_race_recovery_and_corrupt_cart_response: FAILED
+2026-12-17 20:37:49,554 INFO Playwright trace saved: trace_20261217T150743Z_ui-run.zip
+2026-12-17 20:37:49,840 INFO SESSION result=failed collected=2 passed=1 failed=1 skipped=0 errors=0

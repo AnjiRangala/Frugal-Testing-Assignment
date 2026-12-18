@@ -1,0 +1,18 @@
+# Q2 Video Presentation Script
+
+Target duration: about 6.5 minutes, with extra time available for the source walkthrough.
+
+| Part / duration | What to say | What to show / file to open | Terminal command | Actual result to explain |
+| --- | --- | --- | --- | --- |
+| 1. Candidate introduction / 20 sec | “My name is Rangala Anji, roll number 23BQ1A05J4, from CSE at Vasireddy Venkatadri Institute of Technology.” | `README.md` title and candidate details. | None. | Introduce Q2 and its localhost-only scope. |
+| 2. Project objective / 25 sec | “This project tests authentication ordering and idempotent booking updates, including an unauthenticated replay.” | `README.md`, `REQUIREMENT_TRACEABILITY.md`. | None. | Synthetic booking data and test-only token. |
+| 3. Live application demonstration / 35 sec | “I start the local Flask mock. The root URL shows a JSON route index, and the API has auth, booking creation, retrieval, and update routes.” | Browser at `http://127.0.0.1:5000/`; terminal 1 and `server.py`. | `python server.py` | JSON root index returns 200; no external API is called. |
+| 4. Terminal test execution / 45 sec | “Now I run the complete suite against that local server.” | Terminal 2 with pytest output. | `python -m pytest -v tests\test_api_automation.py` | Submission-copy run: 9 tests passed in 0.36 seconds. |
+| 5. Actual results / 50 sec | “The log shows a POST 201 and its runtime booking ID, then the JSON, local timestamp, and SHA-256 key. The authenticated PUT returned 200. The same bytes/key without Authorization returned 401 in 3.143 milliseconds.” | `reports/execution.log`, then `reports/test_summary.json`. | `Get-Content .\reports\execution.log` | No token is printed; the security assertion and final 9/9 pass are visible. |
+| 6. Complete source walkthrough / 1 min 50 sec | “The client builds the exact bytes/key; the server authenticates before looking at cache; pytest checks replay, duplicate, conflict, and invalid inputs.” | Open `server.py`, `api_client.py`, `tests/conftest.py`, `tests/test_api_automation.py`, `requirements.txt`, then reports. | Optional: `Get-ChildItem -Force` | Explain `BookingStore`, `CachedResponse`, `create_app`, `prepare_update`, and status/version assertions. |
+| 7. GitHub Copilot prompts / 35 sec | “The indexed history has the original API project brief. There is no separate final-review prompt in the accessible conversation.” | `GENAI_PROMPT_HISTORY.md`; open Copilot Chat session `b6a29c74-509e-4faa-ab9b-650c654ca471`, turn 0. | None. | Quote only recorded prompts; do not invent extra analysis or review messages. |
+| 8. Debugging and improvements / 45 sec | “The initial server command ran from the wrong directory and could not find `server.py`; it was relaunched by absolute path. The current Q2 project has its own venv and logs the ID/key for this presentation.” | `GENAI_PROMPT_HISTORY.md`, then `RUN_COMMANDS.md`. | Show prior command output if captured; otherwise no re-execution needed. | Current suite passes; earlier working-directory error is not a current app failure. |
+| 9. Technical justification / 30 sec | “The digest stays attached to the exact body, and authentication precedes cache lookup. Version checks prove authorized duplicates do not write again.” | `TECHNICAL_JUSTIFICATION.md`, `server.py`, `api_client.py`. | None. | Note the static token and memory store are demonstration limitations. |
+| 10. Conclusion / 15 sec | “The localhost suite has passed. I have not recorded or uploaded this video yet.” | `RECORDING_CHECKLIST.md`. | Stop server with Ctrl+C after recording. | Drive/upload statuses remain not done. |
+
+Estimated total: about 6.5 minutes. Use the actual values in the most recent log if you rerun before recording.

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef2f0">
+  <title>Ledger / Secure Authorization Demo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="components.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./">NORTHSTAR <span>LEDGER SYSTEMS</span></a>
+    <span class="environment"><span class="status-dot"></span> LOCAL DEMO ENVIRONMENT</span>
+  </header>
+  <main class="page-shell">
+    <section class="intro" aria-labelledby="page-title">
+      <div class="intro-copy">
+        <p class="eyebrow">PAYMENT CONTROL / 01</p>
+        <h1 id="page-title">Authorize a<br><em>ledger entry.</em></h1>
+        <p class="description">A local component-boundary demonstration. No payment is submitted and no external service is contacted.</p>
+      </div>
+      <aside class="boundary-note" aria-label="Boundary model">
+        <span class="boundary-mark" aria-hidden="true">⌘</span>
+        <div><strong>Component boundary map</strong><span>Closed application root → open gateway root → same-origin ledger frame</span></div>
+      </aside>
+    </section>
+    <main-application></main-application>
+    <section class="explanation" aria-labelledby="limits-title">
+      <div class="section-label"><span>TECHNICAL NOTE</span><span>01 — 03</span></div>
+      <div class="explanation-grid">
+        <h2 id="limits-title">Boundaries are<br><em>real boundaries.</em></h2>
+        <div class="explanation-copy">
+          <p>An existing closed Shadow Root is not returned by <code>host.shadowRoot</code>; standard page JavaScript cannot query through it. Ordinary <code>querySelector</code> also stops at every shadow boundary.</p>
+          <p>This owned demo retains the closed root in a private WeakMap and offers a narrow test interface only when the page is opened with <code>?testMode=1</code>. The interface is absent in normal mode. Open roots and same-origin iframe documents remain traversable through their normal browser APIs.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><span>NORTHSTAR / LOCAL TEST FIXTURE</span><span>ACCESSIBLE BY DESIGN</span></footer>
+</body>
+</html>

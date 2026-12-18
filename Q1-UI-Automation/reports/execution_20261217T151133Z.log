@@ -1,0 +1,7 @@
+2026-12-17 20:41:34,665 INFO TEST tests/test_ui_automation.py::test_catalog_endpoint_has_synthetic_products: PASSED
+2026-12-17 20:41:36,461 INFO Product API interception selected_delay_ms=3675 url=http://127.0.0.1:5001/api/products
+2026-12-17 20:41:40,197 INFO Product API fulfilled status=200 actual_elapsed_ms=3735.32
+2026-12-17 20:41:40,524 INFO Skeleton disappeared at 2026-12-17T15:11:40.252439+00:00; Playwright double-click started offset_ms=271.96
+2026-12-17 20:41:40,624 INFO TEST tests/test_ui_automation.py::test_delayed_loading_race_recovery_and_corrupt_cart_response: FAILED
+2026-12-17 20:41:40,919 INFO Playwright trace saved: trace_20261217T151133Z_ui-run.zip
+2026-12-17 20:41:41,179 INFO SESSION result=failed collected=2 passed=1 failed=1 skipped=0 errors=0

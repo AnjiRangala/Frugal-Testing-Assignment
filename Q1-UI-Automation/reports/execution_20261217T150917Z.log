@@ -1,0 +1,14 @@
+2026-12-17 20:39:17,802 INFO TEST tests/test_ui_automation.py::test_catalog_endpoint_has_synthetic_products: PASSED
+2026-12-17 20:39:23,116 INFO Product API interception selected_delay_ms=4069 url=http://127.0.0.1:5001/api/products
+2026-12-17 20:39:27,254 INFO Product API fulfilled status=200 actual_elapsed_ms=4137.65
+2026-12-17 20:39:27,986 INFO Skeleton disappeared at 2026-12-17T15:09:27.451654+00:00; first size-selector click attempt offset_ms=212.38
+2026-12-17 20:39:28,053 WARNING Race interaction failure attempt=1 error=ElementHandle.click: Element is not attached to the DOM
+Call log:
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+
+2026-12-17 20:39:28,054 INFO Recovery attempt=2: reacquiring size selector before retry
+2026-12-17 20:39:28,159 INFO Circuit-breaker attempt=2 recovered by clicking reacquired selector
+2026-12-17 20:39:28,258 INFO TEST tests/test_ui_automation.py::test_delayed_loading_race_recovery_and_corrupt_cart_response: FAILED
+2026-12-17 20:39:28,520 INFO Playwright trace saved: trace_20261217T150917Z_ui-run.zip
+2026-12-17 20:39:28,785 INFO SESSION result=failed collected=2 passed=1 failed=1 skipped=0 errors=0

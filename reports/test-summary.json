@@ -1,0 +1,32 @@
+{
+  "verified_on": "2026-12-18",
+  "result": "passed",
+  "total_passed": 14,
+  "total_failed": 0,
+  "projects": {
+    "Q1-UI-Automation": {
+      "passed": 2,
+      "failed": 0,
+      "duration_seconds": 10.44,
+      "selected_network_delay_ms": 4048,
+      "measured_network_delay_ms": 4091.91,
+      "race_click_offsets_ms": [2.5, 2.5],
+      "race_recovery_attempt": 2,
+      "cart_classification": "SECURE_ERROR_BOUNDARY_FALLBACK"
+    },
+    "Q2-API-Automation": {
+      "passed": 9,
+      "failed": 0,
+      "duration_seconds": 0.36,
+      "unauthenticated_replay_status": 401,
+      "unauthenticated_replay_elapsed_ms": 3.143
+    },
+    "Q3-Shadow-DOM": {
+      "passed": 3,
+      "failed": 0,
+      "duration_seconds": 4.32,
+      "semantic_target_refreshes_verified": 3,
+      "ambiguity_case": "rejected"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f4ef">
+  <title>Fieldwork Supply | Goods for the long way</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script type="module" src="{{ url_for('static', filename='products.js') }}"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="/" aria-label="Fieldwork Supply home">FIELDWORK<span> / SUPPLY</span></a>
+    <nav aria-label="Main navigation"><a class="nav-link active" href="/">Shop</a><a class="nav-link" href="/cart">Cart <span class="nav-arrow">↗</span></a></nav>
+  </header>
+  <main>
+    <section class="catalog-intro">
+      <p class="eyebrow">Equipment, considered</p>
+      <h1>Made for the<br><em>long way around.</em></h1>
+      <p class="intro-copy">Everyday essentials for open roads, early starts, and wherever the map gets quiet.</p>
+      <div class="catalog-meta"><span>FIELD NOTES / 01</span><span>3 OBJECTS / SPRING 2027</span></div>
+    </section>
+    <section id="product-grid" class="product-grid" aria-label="Products" aria-busy="true">
+      <article class="product-card skeleton" aria-hidden="true"><div class="skeleton-image"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div></article>
+      <article class="product-card skeleton" aria-hidden="true"><div class="skeleton-image"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div></article>
+      <article class="product-card skeleton" aria-hidden="true"><div class="skeleton-image"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div></article>
+    </section>
+    <p id="product-status" class="status-message" role="status" aria-live="polite"></p>
+  </main>
+  <footer class="site-footer"><span>FIELDWORK SUPPLY CO.</span><span>BUILT TO BE USED.</span></footer>
+</body>
+</html>
